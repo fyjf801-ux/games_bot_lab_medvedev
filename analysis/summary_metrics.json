@@ -1,0 +1,24 @@
+{
+  "raw_rows": 213,
+  "clean_rows": 210,
+  "duplicates_removed": 3,
+  "missing_before": {
+    "critic_score": 5,
+    "avg_playtime_hours": 3
+  },
+  "critic_mean": 80.56,
+  "critic_std": 9.16,
+  "critic_median": 80.4,
+  "user_mean": 7.96,
+  "user_std": 1.07,
+  "pearson_r": 0.7859,
+  "pearson_p": 2.6401254866704358e-45,
+  "single_user_mean": 8.41,
+  "online_user_mean": 7.43,
+  "single_playtime_median": 28.6,
+  "online_playtime_median": 67.5,
+  "ttest_stat": 7.3726,
+  "ttest_p": 5.319453139309999e-12,
+  "top_genre_by_rating": "Roguelike",
+  "top_genre_rating": 87.61
+}
