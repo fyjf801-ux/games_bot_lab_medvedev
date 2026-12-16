@@ -1,0 +1,18 @@
+name: Check Quakesim Games Bot & Analysis
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install requests numpy pandas matplotlib scipy
+      - name: Check Python syntax
+        run: python -m py_compile config.py storage.py api_client.py main.py analysis/run_analysis.py
+      - name: Verify storage, local catalog and data analysis
+        run: |
+          python -c "from storage import UserStorage; from api_client import GamesAPIClient; assert len(GamesAPIClient().custom_games) >= 20; print('Bot modules OK')"
+          python analysis/run_analysis.py
