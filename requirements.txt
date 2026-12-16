@@ -1,0 +1,7 @@
+python-telegram-bot>=21.0
+requests>=2.31
+python-dotenv>=1.0
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+scipy>=1.11
