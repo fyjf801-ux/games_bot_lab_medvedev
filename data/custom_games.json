@@ -1,0 +1,631 @@
+[
+  {
+    "id": "custom_witcher3",
+    "title": "The Witcher 3: Wild Hunt",
+    "aliases": [
+      "ведьмак 3",
+      "ведьмак",
+      "witcher 3",
+      "witcher"
+    ],
+    "genre": "RPG",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "is_online": false,
+    "release_year": 2015,
+    "developer": "CD PROJEKT RED",
+    "metacritic": 93,
+    "user_score": 9.4,
+    "price": "Платная",
+    "url": "https://store.steampowered.com/app/292030/",
+    "description": "Культовая ролевая игра с открытым миром о ведьмаке Геральте из Ривии, глубоким сюжетом и нелинейными квестами.",
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/header.jpg",
+    "playtime": "50–150 ч",
+    "tags": [
+      "Открытый мир",
+      "Сюжет",
+      "Выбор последствий"
+    ],
+    "source": "Quakesim"
+  },
+  {
+    "id": "custom_cyberpunk",
+    "title": "Cyberpunk 2077",
+    "aliases": [
+      "киберпанк",
+      "киберпанк 2077",
+      "cyberpunk",
+      "cp2077"
+    ],
+    "genre": "RPG",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "is_online": false,
+    "release_year": 2020,
+    "developer": "CD PROJEKT RED",
+    "metacritic": 86,
+    "user_score": 8.5,
+    "price": "Платная",
+    "url": "https://store.steampowered.com/app/1091500/",
+    "description": "Футуристический экшен-RPG в мегаполисе Найт-Сити с киберимплантами, вариативным прохождением и дополнением Phantom Liberty.",
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/header.jpg",
+    "playtime": "35–100 ч",
+    "tags": [
+      "Киберпанк",
+      "Открытый мир",
+      "От первого лица"
+    ],
+    "source": "Quakesim"
+  },
+  {
+    "id": "custom_cs2",
+    "title": "Counter-Strike 2",
+    "aliases": [
+      "кс 2",
+      "кс2",
+      "cs2",
+      "cs",
+      "counter strike"
+    ],
+    "genre": "Shooter",
+    "platforms": [
+      "PC"
+    ],
+    "is_online": true,
+    "release_year": 2023,
+    "developer": "Valve",
+    "metacritic": 82,
+    "user_score": 7.6,
+    "price": "Бесплатная (F2P)",
+    "url": "https://store.steampowered.com/app/730/",
+    "description": "Главный соревновательный тактический командный шутер 5 на 5 на движке Source 2.",
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/header.jpg",
+    "playtime": "Бесконечно",
+    "tags": [
+      "Киберспорт",
+      "5v5",
+      "Тактика"
+    ],
+    "source": "Quakesim"
+  },
+  {
+    "id": "custom_dota2",
+    "title": "Dota 2",
+    "aliases": [
+      "дота",
+      "дота 2",
+      "dota",
+      "dota 2"
+    ],
+    "genre": "MOBA",
+    "platforms": [
+      "PC"
+    ],
+    "is_online": true,
+    "release_year": 2013,
+    "developer": "Valve",
+    "metacritic": 90,
+    "user_score": 8.1,
+    "price": "Бесплатная (F2P)",
+    "url": "https://store.steampowered.com/app/570/",
+    "description": "Глубокая командная MOBA-стратегия с более чем 120 героями и крупнейшими киберспортивными турнирами.",
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/header.jpg",
+    "playtime": "Бесконечно",
+    "tags": [
+      "Киберспорт",
+      "Командная",
+      "Стратегия"
+    ],
+    "source": "Quakesim"
+  },
+  {
+    "id": "custom_valorant",
+    "title": "Valorant",
+    "aliases": [
+      "валорант",
+      "valorant"
+    ],
+    "genre": "Shooter",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "is_online": true,
+    "release_year": 2020,
+    "developer": "Riot Games",
+    "metacritic": 80,
+    "user_score": 7.4,
+    "price": "Бесплатная (F2P)",
+    "url": "https://playvalorant.com/",
+    "description": "Тактический командный шутер 5 на 5 с уникальными агентами и их способностями.",
+    "image_url": "",
+    "playtime": "Бесконечно",
+    "tags": [
+      "Агенты",
+      "5v5",
+      "Тактический шутер"
+    ],
+    "source": "Quakesim"
+  },
+  {
+    "id": "custom_minecraft",
+    "title": "Minecraft",
+    "aliases": [
+      "майнкрафт",
+      "майн",
+      "minecraft"
+    ],
+    "genre": "Sandbox",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch",
+      "Mobile"
+    ],
+    "is_online": true,
+    "release_year": 2011,
+    "developer": "Mojang Studios",
+    "metacritic": 93,
+    "user_score": 8.8,
+    "price": "Платная",
+    "url": "https://www.minecraft.net/",
+    "description": "Легендарная воксельная песочница с бесконечным открытым миром, выживанием, строительством и серверами.",
+    "image_url": "",
+    "playtime": "Бесконечно",
+    "tags": [
+      "Выживание",
+      "Строительство",
+      "Кооператив"
+    ],
+    "source": "Quakesim"
+  },
+  {
+    "id": "custom_rdr2",
+    "title": "Red Dead Redemption 2",
+    "aliases": [
+      "рдр 2",
+      "рдр2",
+      "rdr2",
+      "red dead"
+    ],
+    "genre": "Action-Adventure",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "is_online": true,
+    "release_year": 2018,
+    "developer": "Rockstar Games",
+    "metacritic": 97,
+    "user_score": 9.3,
+    "price": "Платная",
+    "url": "https://store.steampowered.com/app/1174180/",
+    "description": "Эпический вестерн о банде Ван дер Линде с невероятной детализацией живого мира Дикого Запада.",
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
+    "playtime": "60–170 ч",
+    "tags": [
+      "Вестерн",
+      "Открытый мир",
+      "Сюжет"
+    ],
+    "source": "Quakesim"
+  },
+  {
+    "id": "custom_eldenring",
+    "title": "Elden Ring",
+    "aliases": [
+      "элден ринг",
+      "elden ring",
+      "elden"
+    ],
+    "genre": "RPG",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "is_online": true,
+    "release_year": 2022,
+    "developer": "FromSoftware",
+    "metacritic": 96,
+    "user_score": 8.9,
+    "price": "Платная",
+    "url": "https://store.steampowered.com/app/1245620/",
+    "description": "Мрачная фэнтезийная action-RPG с огромным открытым миром Междуземья от Хидэтаки Миядзаки и Джорджа Мартина.",
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg",
+    "playtime": "60–140 ч",
+    "tags": [
+      "Souls-like",
+      "Фэнтези",
+      "Боссы"
+    ],
+    "source": "Quakesim"
+  },
+  {
+    "id": "custom_bg3",
+    "title": "Baldur's Gate 3",
+    "aliases": [
+      "балдурс гейт 3",
+      "бг3",
+      "bg3",
+      "baldurs gate"
+    ],
+    "genre": "RPG",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "is_online": true,
+    "release_year": 2023,
+    "developer": "Larian Studios",
+    "metacritic": 96,
+    "user_score": 9.5,
+    "price": "Платная",
+    "url": "https://store.steampowered.com/app/1086940/",
+    "description": "Партийная ролевая игра по правилам D&D 5e с огромной свободой решений и кооперативным режимом.",
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/header.jpg",
+    "playtime": "75–160 ч",
+    "tags": [
+      "D&D 5e",
+      "Кооператив",
+      "Нелинейность"
+    ],
+    "source": "Quakesim"
+  },
+  {
+    "id": "custom_gtav",
+    "title": "Grand Theft Auto V",
+    "aliases": [
+      "гта 5",
+      "гта5",
+      "gta 5",
+      "gta v",
+      "gta"
+    ],
+    "genre": "Action-Adventure",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "is_online": true,
+    "release_year": 2013,
+    "developer": "Rockstar North",
+    "metacritic": 96,
+    "user_score": 8.4,
+    "price": "Платная",
+    "url": "https://store.steampowered.com/app/271590/",
+    "description": "Криминальный боевик в открытом мире Лос-Сантоса с тремя главными героями и масштабным режимом GTA Online.",
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg",
+    "playtime": "35–120+ ч",
+    "tags": [
+      "Открытый мир",
+      "Экшен",
+      "GTA Online"
+    ],
+    "source": "Quakesim"
+  },
+  {
+    "id": "custom_tarkov",
+    "title": "Escape from Tarkov",
+    "aliases": [
+      "тарков",
+      "ефт",
+      "eft",
+      "tarkov"
+    ],
+    "genre": "Shooter",
+    "platforms": [
+      "PC"
+    ],
+    "is_online": true,
+    "release_year": 2017,
+    "developer": "Battlestate Games",
+    "metacritic": 81,
+    "user_score": 7.5,
+    "price": "Платная",
+    "url": "https://www.escapefromtarkov.com/",
+    "description": "Хардкорный реалистичный extraction-шутер с глубокой кастомизацией оружия и элементами выживания.",
+    "image_url": "",
+    "playtime": "Бесконечно",
+    "tags": [
+      "Extraction",
+      "Хардкор",
+      "Реализм"
+    ],
+    "source": "Quakesim"
+  },
+  {
+    "id": "custom_lol",
+    "title": "League of Legends",
+    "aliases": [
+      "лига легенд",
+      "лол",
+      "lol",
+      "league"
+    ],
+    "genre": "MOBA",
+    "platforms": [
+      "PC"
+    ],
+    "is_online": true,
+    "release_year": 2009,
+    "developer": "Riot Games",
+    "metacritic": 78,
+    "user_score": 7.2,
+    "price": "Бесплатная (F2P)",
+    "url": "https://www.leagueoflegends.com/",
+    "description": "Самая популярная в мире командная MOBA-игра с более чем 160 чемпионами и динамичными матчами.",
+    "image_url": "",
+    "playtime": "Бесконечно",
+    "tags": [
+      "Киберспорт",
+      "5v5",
+      "160+ чемпионов"
+    ],
+    "source": "Quakesim"
+  },
+  {
+    "id": "custom_hollowknight",
+    "title": "Hollow Knight",
+    "aliases": [
+      "холлоу найт",
+      "полый рыцарь",
+      "hollow knight"
+    ],
+    "genre": "Action-Adventure",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "is_online": false,
+    "release_year": 2017,
+    "developer": "Team Cherry",
+    "metacritic": 90,
+    "user_score": 9.2,
+    "price": "Платная",
+    "url": "https://store.steampowered.com/app/367520/",
+    "description": "Атмосферная метроидвания с ручной 2D-графикой, сложными боссами и мрачным подземным королевством Халлоунест.",
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/header.jpg",
+    "playtime": "25–60 ч",
+    "tags": [
+      "Метроидвания",
+      "2D-арт",
+      "Инди"
+    ],
+    "source": "Quakesim"
+  },
+  {
+    "id": "custom_terraria",
+    "title": "Terraria",
+    "aliases": [
+      "террария",
+      "terraria"
+    ],
+    "genre": "Sandbox",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch",
+      "Mobile"
+    ],
+    "is_online": true,
+    "release_year": 2011,
+    "developer": "Re-Logic",
+    "metacritic": 83,
+    "user_score": 9.1,
+    "price": "Платная",
+    "url": "https://store.steampowered.com/app/105600/",
+    "description": "Приключенческая 2D-песочница с крафтом, строительством, десятками боссов и кооперативом.",
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg",
+    "playtime": "50–200+ ч",
+    "tags": [
+      "Крафт",
+      "Боссы",
+      "2D-песочница"
+    ],
+    "source": "Quakesim"
+  },
+  {
+    "id": "custom_hl2",
+    "title": "Half-Life 2",
+    "aliases": [
+      "халф лайф 2",
+      "хл2",
+      "hl2",
+      "half life"
+    ],
+    "genre": "Shooter",
+    "platforms": [
+      "PC"
+    ],
+    "is_online": false,
+    "release_year": 2004,
+    "developer": "Valve",
+    "metacritic": 96,
+    "user_score": 9.4,
+    "price": "Платная",
+    "url": "https://store.steampowered.com/app/220/",
+    "description": "Классический научно-фантастический шутер от первого лица, перевернувший индустрию физикой и режиссурой.",
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220/header.jpg",
+    "playtime": "13–20 ч",
+    "tags": [
+      "Sci-Fi",
+      "Классика",
+      "Физика"
+    ],
+    "source": "Quakesim"
+  },
+  {
+    "id": "custom_apex",
+    "title": "Apex Legends",
+    "aliases": [
+      "апекс",
+      "apex",
+      "apex legends"
+    ],
+    "genre": "Shooter",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "is_online": true,
+    "release_year": 2019,
+    "developer": "Respawn Entertainment",
+    "metacritic": 88,
+    "user_score": 7.6,
+    "price": "Бесплатная (F2P)",
+    "url": "https://store.steampowered.com/app/1172470/",
+    "description": "Динамичная командная королевская битва с уникальными легендами и паркуром.",
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1172470/header.jpg",
+    "playtime": "Бесконечно",
+    "tags": [
+      "Battle Royale",
+      "Динамика",
+      "Отряды"
+    ],
+    "source": "Quakesim"
+  },
+  {
+    "id": "custom_hades",
+    "title": "Hades",
+    "aliases": [
+      "хейдес",
+      "аид",
+      "hades"
+    ],
+    "genre": "Roguelike",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "is_online": false,
+    "release_year": 2020,
+    "developer": "Supergiant Games",
+    "metacritic": 93,
+    "user_score": 9.1,
+    "price": "Платная",
+    "url": "https://store.steampowered.com/app/1145360/",
+    "description": "Стильный рогалик в сеттинге древнегреческой мифологии с бодрым боем и живым сюжетом.",
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145360/header.jpg",
+    "playtime": "25–80 ч",
+    "tags": [
+      "Рогалик",
+      "Мифология",
+      "Саундтрек"
+    ],
+    "source": "Quakesim"
+  },
+  {
+    "id": "custom_skyrim",
+    "title": "The Elder Scrolls V: Skyrim",
+    "aliases": [
+      "скайрим",
+      "skyrim",
+      "tes 5"
+    ],
+    "genre": "RPG",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "is_online": false,
+    "release_year": 2011,
+    "developer": "Bethesda Game Studios",
+    "metacritic": 94,
+    "user_score": 8.9,
+    "price": "Платная",
+    "url": "https://store.steampowered.com/app/489830/",
+    "description": "Легендарная фэнтезийная RPG в провинции Скайрим с драконами, гильдиями и тысячами модификаций.",
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/489830/header.jpg",
+    "playtime": "40–200+ ч",
+    "tags": [
+      "Фэнтези",
+      "Открытый мир",
+      "Моды"
+    ],
+    "source": "Quakesim"
+  },
+  {
+    "id": "custom_wow",
+    "title": "World of Warcraft",
+    "aliases": [
+      "вов",
+      "wow",
+      "warcraft"
+    ],
+    "genre": "MMORPG",
+    "platforms": [
+      "PC"
+    ],
+    "is_online": true,
+    "release_year": 2004,
+    "developer": "Blizzard Entertainment",
+    "metacritic": 93,
+    "user_score": 8.1,
+    "price": "Подписка",
+    "url": "https://worldofwarcraft.blizzard.com/",
+    "description": "Культовая MMORPG во вселенной Азерота с рейдами, подземельями и многолетней историей.",
+    "image_url": "",
+    "playtime": "Бесконечно",
+    "tags": [
+      "Рейды",
+      "PvP / PvE",
+      "Азерот"
+    ],
+    "source": "Quakesim"
+  },
+  {
+    "id": "custom_portal2",
+    "title": "Portal 2",
+    "aliases": [
+      "портал 2",
+      "портал",
+      "portal 2",
+      "portal"
+    ],
+    "genre": "Puzzle",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "is_online": true,
+    "release_year": 2011,
+    "developer": "Valve",
+    "metacritic": 95,
+    "user_score": 9.5,
+    "price": "Платная",
+    "url": "https://store.steampowered.com/app/620/",
+    "description": "Эталонная научно-фантастическая головоломка с портальной пушкой, блестящим юмором и кооперативной кампанией.",
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/header.jpg",
+    "playtime": "9–16 ч",
+    "tags": [
+      "Головоломка",
+      "Кооператив",
+      "Юмор"
+    ],
+    "source": "Quakesim"
+  }
+]
