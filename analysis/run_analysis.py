@@ -134,7 +134,7 @@ def run() -> dict:
     fig, axes = plt.subplots(1, 2, figsize=(10.8, 4.5))
     bp1 = axes[0].boxplot(
         [single_scores, online_scores],
-        labels=["Одиночные игры", "Онлайн-игры"],
+        tick_labels=["Одиночные игры", "Онлайн-игры"],
         patch_artist=True,
         medianprops={"color": CORAL, "linewidth": 2},
     )
@@ -148,7 +148,7 @@ def run() -> dict:
     online_pt = df.loc[df["is_online"] == 1, "avg_playtime_hours"]
     bp2 = axes[1].boxplot(
         [single_pt, online_pt],
-        labels=["Одиночные игры", "Онлайн-игры"],
+        tick_labels=["Одиночные игры", "Онлайн-игры"],
         patch_artist=True,
         medianprops={"color": CORAL, "linewidth": 2},
     )
